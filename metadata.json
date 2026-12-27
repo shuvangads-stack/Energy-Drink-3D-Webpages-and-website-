@@ -1,0 +1,6 @@
+{
+  "name": "PEPP",
+  "description": "Vitamin-sparked botanical energy drinks in four vivid flavour worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
